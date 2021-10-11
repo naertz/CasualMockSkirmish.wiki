@@ -1,0 +1,1 @@
+A **Grunt** is a low-level creature in Casual Mock Skirmish.
