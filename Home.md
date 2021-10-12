@@ -1,5 +1,6 @@
 ## Warrior Types
-These are all the different kinds of creatures to choose from in Casual Mock Skirmish.
+
+These are all the different kinds of creatures to choose from in Casual Mock Skirmish. These creatures were created by [Owen Miner](https://github.com/osminer00), [Lukas Lawler](https://github.com/LukasLawler), and [Jeffrey Garretto](https://github.com/garretto1003), and stats were optimized by [Gage Decker](https://github.com/gdecker2002). All attacks were created by Tanner Babcock.
 
 ### Low Level Creatures
 
@@ -26,8 +27,8 @@ These are all the different kinds of creatures to choose from in Casual Mock Ski
 
 |Warrior | Health | Attack |
 |--------|--------|--------|
-|**Ogre**| 1000 HP | 50-200 ATK |
-|**Serpent**| 1200 HP | 250-400 ATK |
-|**Mammoth**| 1500 HP | 150-170 ATK |
-|**Basilisk**| 3500 HP | 250-400 ATK |
-|**Dragon**| 4000 HP | 250-300 ATK |
+|**[Ogre](https://github.com/naertz/CasualMockSkirmish/wiki/High-Level-Attacks#ogre)**| 1000 HP | 50-200 ATK |
+|**[Serpent](https://github.com/naertz/CasualMockSkirmish/wiki/High-Level-Attacks#serpent)**| 1200 HP | 250-400 ATK |
+|**[Mammoth](https://github.com/naertz/CasualMockSkirmish/wiki/High-Level-Attacks#mammoth)**| 1500 HP | 150-170 ATK |
+|**[Basilisk](https://github.com/naertz/CasualMockSkirmish/wiki/High-Level-Attacks#basilisk)**| 3500 HP | 250-400 ATK |
+|**[Dragon](https://github.com/naertz/CasualMockSkirmish/wiki/High-Level-Attacks#dragon)**| 4000 HP | 250-300 ATK |
