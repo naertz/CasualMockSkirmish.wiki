@@ -1,6 +1,7 @@
 The following Warriors appear in order from lowest HP to highest. The **Snowman** is capable of doing the most damage as a low-level creature.
 
 ## Snowman
+30 HP
 
 | Attack Name | Damage | Chance of Success |
 |-------------|--------|-------------------|
@@ -8,6 +9,7 @@ The following Warriors appear in order from lowest HP to highest. The **Snowman*
 | **Earthquake** | 80 ATK | 25% |
 
 ## Bandit
+60 HP
 
 | Attack Name | Damage | Chance of Success |
 |-------------|--------|-------------------|
@@ -15,6 +17,7 @@ The following Warriors appear in order from lowest HP to highest. The **Snowman*
 | **Pillage** | 30 ATK | 75% |
 
 ## Witch
+75 HP
 
 | Attack Name | Damage | Chance of Success |
 |-------------|--------|-------------------|
@@ -22,6 +25,7 @@ The following Warriors appear in order from lowest HP to highest. The **Snowman*
 | **Hex** | 75 ATK | 60% |
 
 ## Grunt
+100 HP
 
 | Attack Name | Damage | Chance of Success |
 |-------------|--------|-------------------|
@@ -29,6 +33,7 @@ The following Warriors appear in order from lowest HP to highest. The **Snowman*
 | **Freeze** | 20 ATK | 50% |
 
 ## Goblin
+150 HP
 
 | Attack Name | Damage | Chance of Success |
 |-------------|--------|-------------------|
@@ -36,6 +41,7 @@ The following Warriors appear in order from lowest HP to highest. The **Snowman*
 | **Pitchfork Stab** | 40 ATK | 60% |
 
 ## Wolf
+200 HP
 
 | Attack Name | Damage | Chance of Success |
 |-------------|--------|-------------------|
