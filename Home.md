@@ -5,12 +5,12 @@ These are all the different kinds of creatures to choose from in Casual Mock Ski
 
 |Warrior  | Health | Attack |
 |---------|--------|--------|
-| **Snowman** | 30 HP | 10-80 ATK|
-| **Bandit**| 60 HP | 20-30 ATK|
-| **Witch** | 75 HP | 60-75 ATK|
-| **Grunt**| 100 HP | 10-20 ATK|
-| **Goblin**| 150 HP | 35-40 ATK|
-| **Wolf**| 200 HP | 15-20 ATK|
+| **[Snowman](https://github.com/naertz/CasualMockSkirmish/wiki/Low-Level-Attacks#snowman)** | 30 HP | 10-80 ATK|
+| **[Bandit](https://github.com/naertz/CasualMockSkirmish/wiki/Low-Level-Attacks#bandit)**| 60 HP | 20-30 ATK|
+| **[Witch](https://github.com/naertz/CasualMockSkirmish/wiki/Low-Level-Attacks#witch)** | 75 HP | 60-75 ATK|
+| **[Grunt](https://github.com/naertz/CasualMockSkirmish/wiki/Low-Level-Attacks#grunt)**| 100 HP | 10-20 ATK|
+| **[Goblin](https://github.com/naertz/CasualMockSkirmish/wiki/Low-Level-Attacks#goblin)**| 150 HP | 35-40 ATK|
+| **[Wolf](https://github.com/naertz/CasualMockSkirmish/wiki/Low-Level-Attacks#wolf)**| 200 HP | 15-20 ATK|
 
 ### Medium Level Creatures
 
