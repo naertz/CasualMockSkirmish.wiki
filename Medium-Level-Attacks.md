@@ -5,6 +5,7 @@ The following Warriors appear in order from lowest HP to highest. The **Sorcerer
 
 |Attack Name|Damage|Chance of Success|
 |-----------|------|-----------------|
+| **Reanimate Dead** | 60 ATK | 50% |
 | **Fire Ball** | 75 ATK | 50% |
 | **Thunder Bolt** | 85 ATK | 25% |
 
@@ -13,6 +14,7 @@ The following Warriors appear in order from lowest HP to highest. The **Sorcerer
 
 |Attack Name|Damage|Chance of Success|
 |-----------|------|-----------------|
+| **Pugilism** | 20 ATK | 75% |
 | **Curse** | 40 ATK | 60% |
 | **Trip** | 50 ATK | 50% |
 
@@ -21,6 +23,7 @@ The following Warriors appear in order from lowest HP to highest. The **Sorcerer
 
 |Attack Name|Damage|Chance of Success|
 |-----------|------|-----------------|
+| **Bite** | 40 ATK | 60% |
 | **Pickpocket** | 45 ATK | 50% |
 | **Scratch** | 50 ATK | 50% |
 
@@ -31,11 +34,13 @@ The following Warriors appear in order from lowest HP to highest. The **Sorcerer
 |-----------|------|-----------------|
 | **Javelin Charge** | 35 ATK | 60% |
 | **Arrow Strike** | 60 ATK | 25% |
+| **Trample** | 80 ATK | 50% |
 
 ## Ghost
 1000 HP
 
 |Attack Name|Damage|Chance of Success|
 |-----------|------|-----------------|
-| **Spook!** | 2 ATK | 100% |
-| **Haunt** | 3 ATK | 100% |
+| **Ectoplasm** | 20 ATK | 50% |
+| **Spook!** | 30 ATK | 100% |
+| **Haunt** | 40 ATK | 100% |
