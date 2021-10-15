@@ -6,6 +6,7 @@ The following Warriors appear in order from lowest HP to highest. The **Snowman*
 | Attack Name | Damage | Chance of Success |
 |-------------|--------|-------------------|
 | **Snowball** | 10 ATK | 60% |
+| **Frostbite** | 15 ATK | 75% |
 | **Earthquake** | 80 ATK | 25% |
 
 ## Bandit
@@ -13,14 +14,16 @@ The following Warriors appear in order from lowest HP to highest. The **Snowman*
 
 | Attack Name | Damage | Chance of Success |
 |-------------|--------|-------------------|
-| **Stab** | 20 ATK | 60% |
+| **Pocket Sand** | 30 ATK | 50% |
 | **Pillage** | 30 ATK | 75% |
+| **Stab** | 40 ATK | 60% |
 
 ## Witch
 75 HP
 
 | Attack Name | Damage | Chance of Success |
 |-------------|--------|-------------------|
+| **Mean Look** | 10 ATK | 100% |
 | **Poison** | 60 ATK | 50% |
 | **Hex** | 75 ATK | 60% |
 
@@ -31,6 +34,7 @@ The following Warriors appear in order from lowest HP to highest. The **Snowman*
 |-------------|--------|-------------------|
 | **Pugilism** | 10 ATK | 60% |
 | **Freeze** | 20 ATK | 50% |
+| **Maim** | 30 ATK | 50% |
 
 ## Goblin
 150 HP
@@ -39,6 +43,7 @@ The following Warriors appear in order from lowest HP to highest. The **Snowman*
 |-------------|--------|-------------------|
 | **Flare Burn** | 35 ATK | 50% |
 | **Pitchfork Stab** | 40 ATK | 60% |
+| **Pitchfork Toss** | 50 ATK | 25% |
 
 ## Wolf
 200 HP
@@ -47,3 +52,4 @@ The following Warriors appear in order from lowest HP to highest. The **Snowman*
 |-------------|--------|-------------------|
 | **Bite** | 15 ATK | 50% |
 | **Charge** | 20 ATK | 60% |
+| **Maul** | 40 ATK | 25% |
