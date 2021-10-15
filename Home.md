@@ -21,7 +21,7 @@ These are all the different kinds of creatures to choose from in Casual Mock Ski
 |**[Dwarf](https://github.com/naertz/CasualMockSkirmish/wiki/Medium-Level-Attacks#dwarf)**| 300 HP | 40-50 ATK |
 |**[Troll](https://github.com/naertz/CasualMockSkirmish/wiki/Medium-Level-Attacks#troll)**| 400 HP | 45-50 ATK |
 |**[Knight](https://github.com/naertz/CasualMockSkirmish/wiki/Medium-Level-Attacks#knight)**| 600 HP | 35-60 ATK |
-|**[Ghost](https://github.com/naertz/CasualMockSkirmish/wiki/Medium-Level-Attacks#ghost)**| 1000 HP | 2-3 ATK |
+|**[Ghost](https://github.com/naertz/CasualMockSkirmish/wiki/Medium-Level-Attacks#ghost)**| 1000 HP | 20-40 ATK |
 
 ### High Level Creatures
 
@@ -30,5 +30,5 @@ These are all the different kinds of creatures to choose from in Casual Mock Ski
 |**[Ogre](https://github.com/naertz/CasualMockSkirmish/wiki/High-Level-Attacks#ogre)**| 1000 HP | 50-200 ATK |
 |**[Serpent](https://github.com/naertz/CasualMockSkirmish/wiki/High-Level-Attacks#serpent)**| 1200 HP | 250-400 ATK |
 |**[Mammoth](https://github.com/naertz/CasualMockSkirmish/wiki/High-Level-Attacks#mammoth)**| 1500 HP | 150-170 ATK |
-|**[Basilisk](https://github.com/naertz/CasualMockSkirmish/wiki/High-Level-Attacks#basilisk)**| 3500 HP | 250-400 ATK |
-|**[Dragon](https://github.com/naertz/CasualMockSkirmish/wiki/High-Level-Attacks#dragon)**| 4000 HP | 250-300 ATK |
+|**[Basilisk](https://github.com/naertz/CasualMockSkirmish/wiki/High-Level-Attacks#basilisk)**| 2800 HP | 250-350 ATK |
+|**[Dragon](https://github.com/naertz/CasualMockSkirmish/wiki/High-Level-Attacks#dragon)**| 3000 HP | 250-300 ATK |
