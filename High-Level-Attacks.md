@@ -14,6 +14,7 @@ The following Warriors appear in order from lowest HP to highest. The **Serpent*
 
 |Attack Name|Damage|Chance of Success|
 |-----------|------|-----------------|
+| **Swallow** | 130 ATK | 25% |
 | **Poison Fang** | 250 ATK | 50% |
 | **Suffocate** | 400 ATK | 75% |
 
@@ -22,21 +23,24 @@ The following Warriors appear in order from lowest HP to highest. The **Serpent*
 
 |Attack Name|Damage|Chance of Success|
 |-----------|------|-----------------|
+| **Spit** | 30 ATK | 100% |
 | **Stomp** | 150 ATK | 75% |
 | **Tusk Charge** | 170 ATK | 50% |
 
 ## Basilisk
-3500 HP
+2800 HP
 
 |Attack Name|Damage|Chance of Success|
 |-----------|------|-----------------|
+| **Claw Stab** | 100 ATK | 50% |
 | **Poison Tail** | 250 ATK | 50% |
 | **Death Glare** | 400 ATK | 60% |
 
 ## Dragon
-4000 HP
+3000 HP
 
 |Attack Name|Damage|Chance of Success|
 |-----------|------|-----------------|
+| **Abduct** | 100 ATK | 25% |
 | **Talon Strike** | 250 ATK | 50% |
 | **Fire Breath** | 300 ATK | 75% |
