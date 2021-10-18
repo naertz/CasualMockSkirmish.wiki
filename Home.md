@@ -20,7 +20,7 @@ These are all the different kinds of creatures to choose from in Casual Mock Ski
 |**[Sorcerer](https://github.com/naertz/CasualMockSkirmish/wiki/Medium-Level-Attacks#sorcerer)**| 100 HP | 60-85 ATK |
 |**[Dwarf](https://github.com/naertz/CasualMockSkirmish/wiki/Medium-Level-Attacks#dwarf)**| 300 HP | 20-50 ATK |
 |**[Troll](https://github.com/naertz/CasualMockSkirmish/wiki/Medium-Level-Attacks#troll)**| 400 HP | 40-50 ATK |
-|**[Knight](https://github.com/naertz/CasualMockSkirmish/wiki/Medium-Level-Attacks#knight)**| 600 HP | 35-80 ATK |
+|**[Knight](https://github.com/naertz/CasualMockSkirmish/wiki/Medium-Level-Attacks#knight)**| 600 HP | 45-80 ATK |
 |**[Ghost](https://github.com/naertz/CasualMockSkirmish/wiki/Medium-Level-Attacks#ghost)**| 1000 HP | 20-40 ATK |
 
 ### High Level Creatures
