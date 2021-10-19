@@ -32,15 +32,15 @@ The following Warriors appear in order from lowest HP to highest. The **Serpent*
 
 |Attack Name|Damage|Chance of Success|
 |-----------|------|-----------------|
-| **Claw Stab** | 100 ATK | 50% |
-| **Poison Tail** | 250 ATK | 50% |
-| **Death Glare** | 400 ATK | 60% |
+| **Claw Stab** | 100 ATK | 100% |
+| **Poison Tail** | 250 ATK | 25% |
+| **Death Glare** | 400 ATK | 50% |
 
 ## Dragon
 3000 HP
 
 |Attack Name|Damage|Chance of Success|
 |-----------|------|-----------------|
-| **Abduct** | 100 ATK | 25% |
+| **Abduct** | 100 ATK | 100% |
 | **Talon Strike** | 250 ATK | 50% |
-| **Fire Breath** | 300 ATK | 75% |
+| **Fire Breath** | 300 ATK | 25% |
